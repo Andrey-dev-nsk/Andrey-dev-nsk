@@ -28,7 +28,7 @@
   * Клиентская часть на **Vue 3 (Composition API) + Pinia + Tailwind CSS**
   * Серверное API на **Node.js + Express** (18 эндпоинтов) и база данных **MongoDB** в контейнере **Docker**
   * Полноценная админ-панель для управления товарами, заказами, подписчиками и журналом Lifestyle
-* **Репозиторий проекта:** [https://github.com](https://github.com)
+* **Репозиторий проекта:** [https://github.com](https://github.com/Andrey-dev-nsk/fashion-shop)
 
 ---
 
