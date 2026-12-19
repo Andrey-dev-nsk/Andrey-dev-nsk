@@ -37,5 +37,5 @@
 Открыт к интересным проектам, стажировкам и задачам по разработке на **Node.js**, **Express**, **MongoDB** и **Vue 3**:
 
 * 💼 **GitHub:** [@Andrey-dev-nsk](https://github.com)
-* ✈️ **vk** `https://vk.ru/id682282984`
-* 📧 **Email:** `andrejmatveev579@GMAIL.COM.com`
+- 💬 **VK:** [vk.ru/id682282984](https://vk.ru)
+- 📧 **Email:** [andrejmatveev579@gmail.com](mailto:andrejmatveev579@gmail.com)
