@@ -34,7 +34,8 @@
 
 ### 📫 Контакты и сотрудничество
 
-Открыт к интересным проектам, стажировкам и задачам по разработке на **Node.js**, **Express**, **MongoDB** и **Vue 3**:
+Открыт к интересным проектам, стажировкам и задачам по разработке на **TypeScript**, **Vue 3**, **Nuxt**, **Nuxt UI**, **Tailwind CSS**, **Node.js**, **Express**, **Prisma**, **PostgreSQL** и **MongoDB**:
+
 
 * 💼 **GitHub:** [@Andrey-dev-nsk](https://github.com)
 - 💬 **VK:** [vk.ru/id682282984](https://vk.ru)
