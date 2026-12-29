@@ -15,7 +15,7 @@
 
 | Направление | Технологии и инструменты |
 | :--- | :--- |
-| **Backend & БД** | `Node.js` • `Express.js` • `Prisma` • `PostgreSQL` • `MongoDB` • `Mongoose` • `REST API` |
+| **Backend & БД** | `Node.js` • `Express.js` • `Prisma` • `PostgreSQL` • `MongoDB` • `Mongoose` • `REST API`  `C#` • `ASP.NET Core` • `EF Core` |
 | **Frontend** | `TypeScript` • `Vue 3` • `Nuxt` • `Nuxt UI` • `Pinia` • `Vue Router` • `Tailwind CSS` • `JavaScript (ES6+)` • `HTML5 / CSS3` |
 | **DevOps & Tools** | `Docker` • `Git` • `GitHub` • `Vite` • `VS Code` |
 
